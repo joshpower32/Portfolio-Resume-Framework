@@ -514,6 +514,11 @@ $("contactForm").addEventListener("submit", async (e) => {
   const btn = form.querySelector('button[type="submit"]');
 
   if (!CONFIG.web3formsKey || CONFIG.web3formsKey === KEY_PLACEHOLDER) {
+    // Demo sites use .example addresses: confirm on screen instead of opening an email app
+    if (/(\.example|@example\.com)$/.test(recipient)) {
+      toast("Demo only: nothing was sent. On a live site, this goes to the business.");
+      return;
+    }
     const subject = encodeURIComponent(`New message from your portfolio — ${fd.get("name") || ""}`);
     const body = encodeURIComponent([...fd.entries()].filter(([k]) => k !== "botcheck").map(([k, v]) => `${k}: ${v}`).join("\n"));
     window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
@@ -565,3 +570,11 @@ if (!CAROUSEL_ENABLED) { document.querySelector(".showcase-bar").style.display =
 buildDots();
 updateBar();
 renderPreset(currentPreset());
+
+// Placeholder links (href="#") explain themselves until real addresses are added
+document.addEventListener("click", (e) => {
+  const link = e.target.closest('a[href="#"]');
+  if (!link) return;
+  e.preventDefault();
+  toast("Demo link: your own link goes here.");
+});

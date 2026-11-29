@@ -270,3 +270,15 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
     .tl-date { text-align: left; }
     .tl-body::before { left: -23px; }
 }
+
+/* ===== Design polish ===== */
+:root { --font-head: "Newsreader", Georgia, serif; --font-body: "Instrument Sans", system-ui, sans-serif; }
+h1, h2, h3, h4 { font-weight: 500; }
+
+/* Finishing details */
+h1, h2, h3 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+::selection { background: var(--brand); color: var(--bg); }
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
+.btn { letter-spacing: .01em; }
+@media (prefers-reduced-motion: reduce) { .btn:hover { transform: none; } }

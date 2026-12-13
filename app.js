@@ -73,29 +73,29 @@ const PRESETS = [
     contact: "Hiring, or need a build partner? Here’s how to reach me.",
   },
   {
-    id: "photographer", label: "Wedding Photographer", style: "warm", accent: ["#c65d6e", "#a4485a", "#f6dde4"],
-    name: "Maya Chen", role: "Wedding & Portrait Photographer",
-    lede: "I capture honest, timeless moments — weddings, couples, and portraits made to be looked back on for a lifetime.",
-    email: "maya@mayachenphoto.example", location: "Hamilton, ON · Travels anywhere", portraitQuery: "female photographer portrait",
-    about: ["I’ve been photographing love stories for ten years. My style is natural, warm, and candid — I’d rather catch a real laugh than a posed smile.",
-            "Based in Hamilton and always happy to travel for the right story."],
-    stats: [["10 yrs", "Behind the lens"], ["150+", "Weddings shot"], ["100%", "5-star reviews"]],
-    skills: ["Weddings", "Portraits", "Engagements", "Events", "Natural Light", "Editorial", "Photo Editing", "Albums"],
+    id: "planner", label: "Wedding Planner", style: "warm", accent: ["#b04a5c", "#933a4b", "#f6dde4"],
+    name: "Maya Chen", role: "Wedding & Event Planner",
+    lede: "I plan calm, beautifully run weddings and celebrations — so you get to enjoy the day instead of managing it.",
+    email: "maya@mayachenevents.example", location: "Hamilton, ON · Weddings across Southern Ontario", portraitQuery: "wedding bouquet bride",
+    about: ["I’ve been planning weddings and celebrations for ten years. My style is warm, organised, and detail-minded — I handle the timelines, vendors, and surprises so you don’t have to.",
+            "Based in Hamilton and happy to plan anywhere in Southern Ontario."],
+    stats: [["10 yrs", "Planning events"], ["150+", "Weddings planned"], ["100%", "5-star reviews"]],
+    skills: ["Full Planning", "Day-of Coordination", "Vendor Management", "Budgeting", "Venue Sourcing", "Décor & Florals", "Timelines", "Rehearsals"],
     work: [
-      { id: "w1", title: "Sarah & Tom — Vineyard Wedding", cat: "Weddings", query: "wedding photography" },
-      { id: "w2", title: "Golden Hour Engagement", cat: "Engagements", query: "engagement couple photoshoot" },
-      { id: "w3", title: "Studio Portraits", cat: "Portraits", query: "portrait photography studio" },
-      { id: "w4", title: "Bridal Florals", cat: "Weddings", query: "wedding bouquet bride" },
-      { id: "w5", title: "Family Session", cat: "Portraits", query: "family portrait outdoor" },
-      { id: "w6", title: "Reception Celebration", cat: "Weddings", query: "wedding reception party" }],
+      { id: "w1", title: "Sarah & Tom — Vineyard Wedding", cat: "Weddings", query: "vineyard wedding" },
+      { id: "w2", title: "Golden Hour Engagement Party", cat: "Celebrations", query: "engagement couple photoshoot" },
+      { id: "w3", title: "Reception Tablescape", cat: "Design", query: "wedding dinner table" },
+      { id: "w4", title: "Family Vow Renewal", cat: "Celebrations", query: "family portrait outdoor" },
+      { id: "w5", title: "Garden Rehearsal Dinner", cat: "Design", query: "catering buffet food" },
+      { id: "w6", title: "Ballroom Reception", cat: "Weddings", query: "wedding reception party" }],
     experience: [
-      ["2018 — Present", "Owner & Lead Photographer", "Maya Chen Photography", "Full-service wedding and portrait studio serving Southern Ontario."],
-      ["2015 — 2018", "Associate Photographer", "Evergreen Studios", "Second-shooter and editor for 200+ weddings."],
-      ["2014 — 2015", "Photography Assistant", "Lumière Photo", "Lighting, set-up, and post-production."],
-      ["2014", "Diploma, Photography", "Mohawk College", "Specialised in portraiture and digital editing."]],
-    quote: "“Maya made us feel completely at ease, and the photos are beyond anything we imagined.”",
+      ["2018 — Present", "Owner & Lead Planner", "Maya Chen Events", "Full-service wedding and event planning across Southern Ontario."],
+      ["2015 — 2018", "Associate Planner", "Evergreen Events", "Coordinated 200+ weddings, from venue walk-throughs to last dance."],
+      ["2014 — 2015", "Event Coordinator", "Lumière Banquet Hall", "Vendor scheduling, floor plans and day-of logistics."],
+      ["2014", "Diploma, Event Management", "Mohawk College", "Event planning, budgeting and hospitality."]],
+    quote: "“Maya made us feel completely at ease. Every detail was handled, and we actually got to enjoy our own wedding.”",
     quoteBy: "— Sarah & Tom, married 2024",
-    contact: "Planning a wedding or want a portrait session? Tell me your date and your story.",
+    contact: "Planning a wedding or celebration? Tell me your date, guest count and what you have in mind.",
   },
   {
     id: "marketer", label: "Marketing Strategist", style: "bold", accent: ["#0e9f6e", "#0b7d56", "#d4f3e6"],
@@ -304,9 +304,8 @@ const PEXELS_PHOTOS = {
   "software development team": { u: "https://images.pexels.com/photos/6804068/pexels-photo-6804068.jpeg", p: "cottonbro studio" },
   "server room data center": { u: "https://images.pexels.com/photos/37730212/pexels-photo-37730212.jpeg", p: "panumas nikhomkhai" },
   "cybersecurity laptop": { u: "https://images.pexels.com/photos/5935794/pexels-photo-5935794.jpeg", p: "Sora Shimazaki" },
-  "wedding photography": { u: "https://images.pexels.com/photos/13434418/pexels-photo-13434418.jpeg", p: "Jonathan Nenemann" },
+  "vineyard wedding": { u: "https://images.pexels.com/photos/13434418/pexels-photo-13434418.jpeg", p: "Jonathan Nenemann" },
   "engagement couple photoshoot": { u: "https://images.pexels.com/photos/11822777/pexels-photo-11822777.jpeg", p: "Hüseyin DERYA" },
-  "portrait photography studio": { u: "https://images.pexels.com/photos/29057425/pexels-photo-29057425.jpeg", p: "Airam Dato-on" },
   "wedding bouquet bride": { u: "https://images.pexels.com/photos/5791588/pexels-photo-5791588.jpeg", p: "Luis Becerra  Fotógrafo" },
   "family portrait outdoor": { u: "https://images.pexels.com/photos/19052057/pexels-photo-19052057.jpeg", p: "Patricio Ledeill" },
   "wedding reception party": { u: "https://images.pexels.com/photos/13434437/pexels-photo-13434437.jpeg", p: "Jonathan Nenemann" },
@@ -354,7 +353,6 @@ const PEXELS_PHOTOS = {
   "outdoor workout park": { u: "https://images.pexels.com/photos/14925388/pexels-photo-14925388.jpeg", p: "Atlantic Ambience" },
   "professional portrait man": { u: "https://images.pexels.com/photos/34299170/pexels-photo-34299170.jpeg", p: "Moisés Sánchez" },
   "software developer portrait": { u: "https://images.pexels.com/photos/5483147/pexels-photo-5483147.jpeg", p: "cottonbro studio" },
-  "female photographer portrait": { u: "https://images.pexels.com/photos/9629927/pexels-photo-9629927.jpeg", p: "Ivan S" },
   "businessman portrait professional": { u: "https://images.pexels.com/photos/37842959/pexels-photo-37842959.jpeg", p: "Julien Realtor" },
   "architect woman portrait": { u: "https://images.pexels.com/photos/11174192/pexels-photo-11174192.jpeg", p: "TUBARONES PHOTOGRAPHY" },
   "nurse portrait professional": { u: "https://images.pexels.com/photos/5430213/pexels-photo-5430213.jpeg", p: "Wundef Media" },
@@ -373,7 +371,7 @@ const workImage = (w, width = 800) =>
 function mediaHTML(w, fallbackSeed) {
   const url = workImage(w);
   const credit = !w.image && PEXELS_PHOTOS[w.query]?.p;
-  if (url) return `<img src="${esc(url)}" alt="${esc(w.title)}"${credit ? ` title="Photo: ${esc(credit)} / Pexels"` : ""} loading="lazy" onerror="this.outerHTML = placeholderSVG(${fallbackSeed})">`;
+  if (url) return `<img src="${esc(url)}" alt=""${credit ? ` title="Photo: ${esc(credit)} / Pexels"` : ""} loading="lazy" onerror="this.outerHTML = placeholderSVG(${fallbackSeed})">`;
   return placeholderSVG(fallbackSeed);
 }
 
@@ -384,6 +382,45 @@ function applyTheme(p) {
   r.setProperty("--brand-dark", p.accent[1]);
   r.setProperty("--brand-soft", p.accent[2]);
   document.body.className = `style-${p.style || "editorial"}`;
+  ensureContrast(p);
+}
+
+// --- Contrast guard (WCAG 2.2 AA) ---------------------------------------
+// Each example has its own accent. These helpers derive text-safe versions so
+// accent-coloured text and buttons always reach 4.5:1, whatever colour is chosen.
+function hexToRgb(h) { h = h.trim().replace("#", ""); if (h.length === 3) h = h.replace(/./g, "$&$&"); const n = parseInt(h, 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; }
+const rgbToHex = (c) => "#" + c.map((v) => Math.round(v).toString(16).padStart(2, "0")).join("");
+function lum(c) { return c.map((v) => { v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); }).reduce((s, v, i) => s + v * [.2126, .7152, .0722][i], 0); }
+function ratio(a, b) { const x = lum(a), y = lum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); }
+// Move a colour toward black or white (whichever direction helps) until it passes against every background
+function readable(hex, bgs, min = 4.5) {
+  const c = hexToRgb(hex), list = bgs.map(hexToRgb);
+  const worst = (col) => Math.min(...list.map((b) => ratio(col, b)));
+  if (worst(c) >= min) return hex;
+  const target = lum(list[0]) > .4 ? [0, 0, 0] : [255, 255, 255];
+  for (let t = .04; t <= 1; t += .04) {
+    const m = c.map((v, i) => v + (target[i] - v) * t);
+    if (worst(m) >= min) return rgbToHex(m);
+  }
+  return rgbToHex(target);
+}
+function ensureContrast(p) {
+  const cs = getComputedStyle(document.body);
+  const get = (v) => cs.getPropertyValue(v).trim();
+  const bgs = [get("--bg"), get("--surface"), get("--tint")].filter((v) => v.startsWith("#"));
+  const b = document.body.style;
+  b.setProperty("--brand-text", readable(p.accent[1], bgs));
+  b.setProperty("--muted", readable(get("--muted"), bgs));
+  // Buttons: pick white or near-black text, and deepen the accent only if neither passes
+  const brand = hexToRgb(p.accent[0]);
+  const onWhite = ratio(brand, [255, 255, 255]), onDark = ratio(brand, [17, 17, 17]);
+  if (Math.max(onWhite, onDark) >= 4.5) {
+    b.setProperty("--brand-btn", p.accent[0]);
+    b.setProperty("--on-brand", onWhite >= onDark ? "#ffffff" : "#111111");
+  } else {
+    b.setProperty("--brand-btn", readable(p.accent[0], ["#ffffff"]));
+    b.setProperty("--on-brand", "#ffffff");
+  }
 }
 
 // --- Render one preset --------------------------------------------------
@@ -423,16 +460,23 @@ function renderPreset(p) {
 function renderFilters(p) {
   const cats = ["All", ...new Set(p.work.map((w) => w.cat))];
   const el = $("workFilters");
-  el.innerHTML = cats.map((c) => `<button class="filter-chip ${c === activeCat ? "active" : ""}" data-cat="${c}">${esc(c)}</button>`).join("");
+  el.innerHTML = cats.map((c) => `<button type="button" class="filter-chip ${c === activeCat ? "active" : ""}" data-cat="${esc(c)}" aria-pressed="${c === activeCat}">${esc(c)}</button>`).join("");
   el.querySelectorAll(".filter-chip").forEach((b) =>
-    b.addEventListener("click", () => { activeCat = b.dataset.cat; renderFilters(p); renderWork(p); }));
+    b.addEventListener("click", () => {
+      activeCat = b.dataset.cat; renderFilters(p); renderWork(p);
+      // Keep keyboard focus on the chosen filter after the buttons re-render
+      el.querySelector(`[data-cat="${CSS.escape(activeCat)}"]`)?.focus();
+      const n = p.work.filter((w) => activeCat === "All" || w.cat === activeCat).length;
+      announce(`Showing ${n} project${n === 1 ? "" : "s"}${activeCat === "All" ? "" : " in " + activeCat}`);
+    }));
 }
 function renderWork(p) {
   const list = p.work.filter((w) => activeCat === "All" || w.cat === activeCat);
   $("workGrid").innerHTML = list.map((w, i) =>
-    `<figure class="work-item" data-id="${w.id}" data-full="${esc(workImage(w, 1600) || "")}" tabindex="0" role="button" aria-label="View ${esc(w.title)}">
+    `<figure class="work-item" data-id="${w.id}" data-full="${esc(workImage(w, 1600) || "")}">
       ${mediaHTML(w, i + 1)}
-      <figcaption class="work-cap"><h3>${esc(w.title)}</h3><span>${esc(w.cat)}</span><span class="work-view">View →</span></figcaption></figure>`
+      <figcaption class="work-cap"><h3>${esc(w.title)}</h3><span>${esc(w.cat)}</span><span class="work-view" aria-hidden="true">View →</span></figcaption>
+      <button type="button" class="work-open"><span class="sr-only">View larger image: ${esc(w.title)}</span></button></figure>`
   ).join("");
 }
 function loadPortrait(p) {
@@ -451,14 +495,14 @@ const stage = $("stage");
 
 function buildDots() {
   $("scDots").innerHTML = PRESETS.map((p, i) =>
-    `<button class="sc-dot ${i === index ? "active" : ""}" data-i="${i}" role="tab" aria-label="${esc(p.label)}" title="${esc(p.label)}"></button>`).join("");
+    `<button type="button" class="sc-dot ${i === index ? "active" : ""}" data-i="${i}" aria-pressed="${i === index}" aria-label="Example ${i + 1}: ${esc(p.label)}" title="${esc(p.label)}"></button>`).join("");
   $("scDots").querySelectorAll(".sc-dot").forEach((d) => d.addEventListener("click", () => goTo(+d.dataset.i)));
 }
 function updateBar() {
   $("scIndex").textContent = index + 1;
   $("scTotal").textContent = PRESETS.length;
   $("scLabel").textContent = currentPreset().label;
-  $("scDots").querySelectorAll(".sc-dot").forEach((d, i) => d.classList.toggle("active", i === index));
+  $("scDots").querySelectorAll(".sc-dot").forEach((d, i) => { d.classList.toggle("active", i === index); d.setAttribute("aria-pressed", String(i === index)); });
 }
 function goTo(i, dirOverride) {
   const n = PRESETS.length;
@@ -468,12 +512,18 @@ function goTo(i, dirOverride) {
   const dir = dirOverride !== undefined ? dirOverride : (target > index ? 1 : -1);
   animating = true;
   index = target;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    renderPreset(currentPreset()); updateBar(); window.scrollTo({ top: 0, behavior: "auto" });
+    announce(`Example ${index + 1} of ${PRESETS.length}: ${currentPreset().label}, ${currentPreset().name}`);
+    animating = false; return;
+  }
   stage.style.transition = "opacity .2s ease, transform .2s ease";
   stage.style.opacity = "0";
   stage.style.transform = `translateX(${-dir * 26}px)`;
   setTimeout(() => {
     renderPreset(currentPreset());
     updateBar();
+    announce(`Example ${index + 1} of ${PRESETS.length}: ${currentPreset().label}, ${currentPreset().name}`);
     window.scrollTo({ top: 0, behavior: "auto" });
     stage.style.transition = "none";
     stage.style.transform = `translateX(${dir * 26}px)`;
@@ -490,17 +540,17 @@ const prev = () => goTo(index - 1, -1);
 ["scNext", "edgeNext"].forEach((id) => $(id).addEventListener("click", next));
 ["scPrev", "edgePrev"].forEach((id) => $(id).addEventListener("click", prev));
 document.addEventListener("keydown", (e) => {
-  if (e.target.matches("input, textarea, select")) return;
+  if (e.target.matches("input, textarea, select, [contenteditable]") || lightbox.classList.contains("show")) return;
   if (e.key === "ArrowRight") next();
   if (e.key === "ArrowLeft") prev();
 });
 
 // --- Lightbox -----------------------------------------------------------
 const lightbox = $("lightbox"), lightboxImg = $("lightbox-img");
-function openLightbox(src, alt) { if (!src) return; lightboxImg.src = src; lightboxImg.alt = alt || ""; lightbox.classList.add("show"); document.body.style.overflow = "hidden"; }
-function closeLightbox() { lightbox.classList.remove("show"); lightboxImg.src = ""; document.body.style.overflow = ""; }
+function openLightbox(src, alt) { if (!src) return; lightboxImg.src = src; lightboxImg.alt = alt ? `Project image: ${alt}` : "Project image"; lightbox.classList.add("show"); document.body.style.overflow = "hidden"; }
+function closeLightbox() { if (!lightbox.classList.contains("show")) return; lightbox.classList.remove("show"); lightboxImg.src = ""; document.body.style.overflow = ""; }
+// Each card has a full-size button, so mouse, touch and keyboard all open the viewer the same way
 $("workGrid").addEventListener("click", (e) => { const it = e.target.closest(".work-item"); if (it) openLightbox(it.dataset.full, it.querySelector("h3")?.textContent); });
-$("workGrid").addEventListener("keydown", (e) => { const it = e.target.closest(".work-item"); if (it && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openLightbox(it.dataset.full, it.querySelector("h3")?.textContent); } });
 lightbox.addEventListener("click", (e) => { if (e.target !== lightboxImg) closeLightbox(); });
 
 // --- Forms + misc -------------------------------------------------------
@@ -526,6 +576,7 @@ $("contactForm").addEventListener("submit", async (e) => {
     return;
   }
 
+  window.PSFormConsent?.stamp(fd, form);  // timestamped privacy consent record
   fd.append("access_key", CONFIG.web3formsKey);
   fd.append("subject", `🔔 NEW MESSAGE — Portfolio contact from ${fd.get("name") || "website"}`);
   fd.append("from_name", currentPreset().name || "Portfolio");
@@ -546,19 +597,32 @@ $("contactForm").addEventListener("submit", async (e) => {
 $("resumeDownload").addEventListener("click", (e) => { e.preventDefault(); toast("Add the client’s real CV PDF and link it here (see README)."); });
 
 const navToggle = $("navToggle"), navLinks = $("navLinks");
-navToggle.addEventListener("click", () => { const o = navLinks.classList.toggle("open"); navToggle.setAttribute("aria-expanded", o); });
-navLinks.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => navLinks.classList.remove("open")));
+const closeNav = () => { navLinks.classList.remove("open"); navToggle.setAttribute("aria-expanded", "false"); };
+navToggle.addEventListener("click", () => { const o = navLinks.classList.toggle("open"); navToggle.setAttribute("aria-expanded", String(o)); });
+navLinks.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeNav));
 document.addEventListener("click", (e) => {
   if (navLinks.classList.contains("open") && !navLinks.contains(e.target) && !navToggle.contains(e.target)) {
     navLinks.classList.remove("open");
     navToggle.setAttribute("aria-expanded", "false");
   }
 });
-document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeLightbox(); });
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && navLinks.classList.contains("open")) { closeNav(); navToggle.focus(); }
+});
+$("lightbox").querySelector(".lightbox-close").addEventListener("click", closeLightbox);
+
+// Screen-reader announcements through a live region that is always on the page
+function announce(msg) {
+  const live = $("srLive");
+  if (!live) return;
+  live.textContent = "";
+  setTimeout(() => { live.textContent = msg; }, 50);
+}
 
 let toastTimer;
 function toast(msg) {
   const t = $("toast"); t.textContent = msg; t.hidden = false;
+  announce(msg);
   requestAnimationFrame(() => t.classList.add("show"));
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => { t.classList.remove("show"); setTimeout(() => (t.hidden = true), 250); }, 3000);

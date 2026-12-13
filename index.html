@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-CA">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,47 +7,46 @@
     <meta name="description" content="A showcase of personal portfolio and resume website examples across different careers — slide through to see styles you can have built for you.">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="preconnect" href="https://images.pexels.com">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="fonts.css">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="consent.css">
 </head>
 <body>
+    <a class="skip-link" href="#stage">Skip to main content</a>
     <!-- ===== Header / Nav ===== -->
     <header class="site-header" id="top">
         <div class="wrap nav">
             <a href="#top" class="brand" id="brandName">Name<span class="brand-dot">.</span></a>
-            <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+            <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span aria-hidden="true">&#9776;</span></button>
             <nav class="nav-links" id="navLinks" aria-label="Primary">
                 <a href="#about">About</a>
                 <a href="#work">Work</a>
                 <a href="#resume">Resume</a>
                 <a href="#contact">Contact</a>
             </nav>
-            <a class="btn btn-outline btn-sm header-cta" href="#" id="resumeDownload">Download CV</a>
+            <a class="btn btn-outline btn-sm header-cta" href="#" id="resumeDownload">Download CV <span class="sr-only">(sample)</span></a>
         </div>
     </header>
 
     <!-- ===== Carousel control bar ===== -->
-    <div class="showcase-bar">
+    <section class="showcase-bar" aria-label="Portfolio examples">
         <div class="wrap showcase-inner">
-            <button class="sc-arrow" id="scPrev" aria-label="Previous example">&#8249;</button>
+            <button class="sc-arrow" id="scPrev" type="button" aria-label="Previous example"><span aria-hidden="true">&#8249;</span></button>
             <div class="sc-meta">
                 <span class="sc-kicker">Portfolio example <b id="scIndex">1</b> / <span id="scTotal">5</span></span>
                 <strong class="sc-label" id="scLabel">Career</strong>
             </div>
-            <button class="sc-arrow" id="scNext" aria-label="Next example">&#8250;</button>
-            <div class="sc-dots" id="scDots" role="tablist" aria-label="Choose an example"></div>
+            <button class="sc-arrow" id="scNext" type="button" aria-label="Next example"><span aria-hidden="true">&#8250;</span></button>
+            <div class="sc-dots" id="scDots" role="group" aria-label="Choose an example"></div>
         </div>
-    </div>
+    </section>
 
     <!-- Big side arrows (slideshow feel) -->
-    <button class="edge-arrow edge-prev" id="edgePrev" aria-label="Previous example">&#8249;</button>
-    <button class="edge-arrow edge-next" id="edgeNext" aria-label="Next example">&#8250;</button>
+    <button class="edge-arrow edge-prev" id="edgePrev" type="button" aria-label="Previous example"><span aria-hidden="true">&#8249;</span></button>
+    <button class="edge-arrow edge-next" id="edgeNext" type="button" aria-label="Next example"><span aria-hidden="true">&#8250;</span></button>
 
     <!-- ===== Stage (everything that changes per example) ===== -->
-    <main id="stage" class="stage">
+    <main id="stage" class="stage" tabindex="-1">
         <!-- Hero -->
         <section class="hero">
             <div class="wrap hero-grid">
@@ -60,11 +59,11 @@
                         <a class="btn btn-primary" href="#work">View my work</a>
                         <a class="btn btn-ghost" href="#contact">Get in touch</a>
                     </div>
-                    <div class="socials" aria-label="Social links">
-                        <a href="#" aria-label="LinkedIn">in</a>
-                        <a href="#" aria-label="Portfolio">pf</a>
-                        <a href="#" aria-label="Instagram">ig</a>
-                        <a href="#" aria-label="Email" id="pEmailIcon">@</a>
+                    <div class="socials" role="group" aria-label="Social links">
+                        <a href="#"><span aria-hidden="true">in</span><span class="sr-only">LinkedIn</span></a>
+                        <a href="#"><span aria-hidden="true">pf</span><span class="sr-only">Portfolio</span></a>
+                        <a href="#"><span aria-hidden="true">ig</span><span class="sr-only">Instagram</span></a>
+                        <a href="#" id="pEmailIcon"><span aria-hidden="true">@</span><span class="sr-only">Email</span></a>
                     </div>
                 </div>
                 <div class="hero-portrait" id="heroPortrait" aria-hidden="true"></div>
@@ -88,9 +87,9 @@
             <div class="wrap">
                 <div class="section-head">
                     <h2>Selected work</h2>
-                    <p>A few recent projects. Click any to take a closer look.</p>
+                    <p>A few recent projects. Select any to take a closer look.</p>
                 </div>
-                <div class="filters" id="workFilters" role="tablist" aria-label="Work categories"></div>
+                <div class="filters" id="workFilters" role="group" aria-label="Filter work by category"></div>
                 <div class="work-grid" id="workGrid"></div>
             </div>
         </section>
@@ -107,7 +106,7 @@
         </section>
 
         <!-- Testimonial -->
-        <section class="section section-quote">
+        <section class="section section-quote" aria-label="Testimonial">
             <div class="wrap">
                 <blockquote class="big-quote" id="pQuote">Quote</blockquote>
                 <p class="quote-by" id="pQuoteBy">— Someone</p>
@@ -122,13 +121,14 @@
                     <p id="pContactBlurb">Blurb</p>
                     <p class="contact-direct" id="pContactDirect"></p>
                 </div>
-                <form class="contact-form" id="contactForm">
+                <form class="contact-form" id="contactForm" data-consent-purpose="reply to my message">
                     <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none !important" aria-hidden="true">
-                    <div class="field"><label>Name<input name="name" required></label></div>
-                    <div class="field"><label>Email<input type="email" name="email" required></label></div>
-                    <div class="field"><label>Message<textarea name="message" rows="4" required></textarea></label></div>
+                    <p class="form-req-note">All fields are required.</p>
+                    <div class="field"><label>Name<input name="name" required autocomplete="name" maxlength="80"></label></div>
+                    <div class="field"><label>Email<input type="email" name="email" required autocomplete="email" maxlength="120"></label></div>
+                    <div class="field"><label>Message<textarea name="message" rows="4" required maxlength="2000"></textarea></label></div>
                     <button type="submit" class="btn btn-primary btn-block">Send message</button>
-                    <p class="fineprint" id="contactNote">Your message goes straight to my inbox — no spam, ever.</p>
+                    <p class="fineprint" id="contactNote" role="status">Your message goes straight to my inbox — no spam, ever.</p>
                 </form>
             </div>
         </section>
@@ -144,19 +144,26 @@
             </div>
         </div>
         <div class="wrap footer-bottom">
-            <small>&copy; <span id="year"></span> Portfolio Showcase — Website by <a href="https://joshpower32.github.io/Power-Studio-Storefront/" target="_blank" rel="noopener">PowerStudio</a>. Placeholder imagery via <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a>.</small>
+            <small>&copy; <span id="year"></span> Portfolio Showcase — Website by <a href="https://powerstudiostorefront.com/" target="_blank" rel="noopener">PowerStudio<span class="sr-only"> (opens in a new tab)</span></a>. Placeholder imagery via <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels<span class="sr-only"> (opens in a new tab)</span></a>.</small>
         </div>
+    
+        <nav class="ps-legal" aria-label="Legal"><div class="wrap"><ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="cookies.html">Cookies</a></li><li><a href="accessibility.html">Accessibility</a></li><li><button type="button" data-cc-open>Cookie settings</button></li></ul></div></nav>
     </footer>
 
     <!-- ===== Lightbox ===== -->
-    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Work image viewer">
-        <span class="lightbox-close" aria-label="Close">&times;</span>
+    <div id="lightbox" class="lightbox" aria-label="Project image" data-ps-dialog>
+        <button type="button" class="lightbox-close" aria-label="Close image"><span aria-hidden="true">&times;</span></button>
         <img id="lightbox-img" src="" alt="">
     </div>
 
     <!-- ===== Toast ===== -->
-    <div class="toast" id="toast" hidden></div>
+    <div class="toast" id="toast" hidden aria-hidden="true"></div>
+    <div class="sr-only" id="srLive" role="status" aria-live="polite"></div>
 
     <script src="app.js"></script>
+    <script src="consent-config.js"></script>
+    <script src="consent.js"></script>
+    <script src="form-consent.js"></script>
+    <script src="dialog-a11y.js"></script>
 </body>
 </html>

@@ -1,0 +1,34 @@
+{
+  "_about": "Settings for the PowerStudio compliance kit. After editing: python3 <path>/_compliance-kit/build.py .",
+  "demo": true,
+  "last_updated": "December 13, 2026",
+  "home": "index.html",
+  "business": {
+    "name": "Portfolio Showcase",
+    "address": ["Hamilton, Ontario"],
+    "city": "Hamilton",
+    "province": "Ontario",
+    "phone": "",
+    "email": "hello@portfolioshowcase.example"
+  },
+  "hosting": {"name": "GitHub Pages", "policy": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"},
+  "third_parties": [
+    {"name": "GitHub Pages", "purpose": "Hosts this website and receives standard technical data (such as IP address) to deliver it securely.", "policy": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"},
+    {"name": "Web3Forms", "purpose": "Delivers messages from the contact form to the site owner's email inbox.", "policy": "https://web3forms.com/dpa"},
+    {"name": "Pexels", "purpose": "Serves the sample photos on this demo website from its image servers.", "policy": "https://www.pexels.com/privacy-policy/"}
+  ],
+  "forms": [{"name": "Contact form", "fields": "your name, email address and message", "marketing": false}],
+  "embeds": [],
+  "booking": {"enabled": false},
+  "refunds": {"enabled": false},
+  "motion_toggle": false,
+  "theme": {
+    "bg": "#fbfaf8", "surface": "#ffffff", "ink": "#1c1c22", "muted": "#5b5b66", "line": "#e6e4df",
+    "brand": "#4f46e5", "on_brand": "#ffffff", "link": "#4338ca", "focus": "#1c1c22",
+    "fonts_css": "fonts.css",
+    "font_head": "\"Newsreader\", Georgia, serif",
+    "font_body": "\"Instrument Sans\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "form_accent": "#4f46e5", "form_error": "#b3261e"
+  },
+  "upgrade": {"forms": {"contactForm": {"purpose": "reply to my message"}}}
+}

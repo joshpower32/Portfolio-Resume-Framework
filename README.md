@@ -1,7 +1,7 @@
 # Personal Portfolio / Resume Framework — Showcase Carousel
 
 A **slideshow of 10 complete portfolio/resume website examples** across different careers
-(product designer, software engineer, wedding photographer, marketing strategist, architect,
+(product designer, software engineer, wedding planner, marketing strategist, architect,
 registered nurse, music producer, private chef, writer/editor, fitness coach). Each example
 is a full portfolio with its own person, work samples, résumé, and contact — and, crucially,
 its own **visual style** (see below), so they look genuinely different, not just recoloured.
@@ -11,7 +11,7 @@ Perfect as a sales showcase: a prospect flips through to find the look they want
 Each preset picks a `style` that swaps the whole aesthetic + layout:
 - **editorial** — light, elegant, serif headings (designer)
 - **noir** — dark mode, bold uppercase, neon accent + offset glow (engineer, producer)
-- **warm** — cream, rounded, organic blob portrait, friendly type (photographer, chef)
+- **warm** — cream, rounded, organic blob portrait, friendly type (wedding planner, chef)
 - **bold** — brutalist: huge uppercase type, sharp corners, offset shadows (marketer, coach)
 - **minimal** — airy, flat, mono labels, centered round-portrait hero (architect, writer)
 - **classic** — formal résumé: serif, portrait-left header, underlined headings (nurse)
@@ -42,7 +42,7 @@ frameworks.
 4. **Real images:** give a work item an `image:` path (e.g. `image:"assets/project1.jpg"`)
    to override Pexels, and replace the headshot by setting that preset’s
    `portraitQuery` → or drop in a real photo. Best fit: the client’s real headshot + their
-   actual work (great for photographers, designers, architects, artists).
+   actual work (great for designers, planners, architects, artists).
 5. **CV download:** point the "Download CV" button at a real PDF
    (`href="assets/name-cv.pdf" download`) and remove the demo handler.
 
